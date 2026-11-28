@@ -28,11 +28,13 @@ running.
 ### Deployment using Makefile
 
 To create/update google cloud function  in dev:
-```make publish_function_to_dev
+```
+make publish_function_to_dev
 ```
 
 To create/update google cloud function in prod:
-```make publish_function_to_prod
+```
+make publish_function_to_prod
 ```
 
 
